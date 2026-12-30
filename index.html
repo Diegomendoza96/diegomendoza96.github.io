@@ -28,8 +28,9 @@ a:focus-visible{outline:3px solid #000;outline-offset:3px}
 <h1>¿Todavía haces procesos manuales en tu negocio?</h1>
 <p>Llega a más sin echarle más horas.</p>
 <p>Teclear una a una las facturas de proveedores para la gestoría. Pasar a mano los pedidos que llegan por WhatsApp. Buscar en tres sitios un dato que necesitas ya. Son cosas por las que no deberías estar preocupado.</p>
-<p>Soy Diego y me dedico al <strong>rediseño de procesos de negocio</strong>: vemos juntos cómo trabajáis y hasta dónde se puede automatizar.</p>
+<p>Soy Diego y me dedico a <strong>quitar trabajo manual a empresas pequeñas</strong>: vemos juntos cómo trabajáis y hasta dónde se puede automatizar.</p>
 <p><strong>Para que tu negocio funcione sin que tengas que estar pendiente de todo.</strong></p>
+<a class="btn" data-cta href="mailto:mendozadeleon53@gmail.com?subject=Una%20tarea%20que%20me%20quita%20tiempo">Cuéntame qué te quita tiempo</a>
 
 <h2>Por ejemplo</h2>
 <ul>
@@ -51,7 +52,7 @@ a:focus-visible{outline:3px solid #000;outline-offset:3px}
 
 <h2>Busco tres empresas para empezar 2027</h2>
 <p>Pequeñas, con una tarea que se repite cada semana y ganas de quitársela de encima.</p>
-<a class="btn" id="cta" href="mailto:mendozadeleon53@gmail.com?subject=Una%20tarea%20que%20me%20quita%20tiempo">Cuéntame qué te quita tiempo</a>
+<a class="btn" data-cta href="mailto:mendozadeleon53@gmail.com?subject=Una%20tarea%20que%20me%20quita%20tiempo">Cuéntame qué te quita tiempo</a>
 <p class="contact" id="contacto">O escríbeme a <a href="mailto:mendozadeleon53@gmail.com">mendozadeleon53@gmail.com</a></p>
 
 <h2>¿No eres tú, pero conoces a alguien?</h2>
@@ -63,9 +64,10 @@ a:focus-visible{outline:3px solid #000;outline-offset:3px}
   // Pon aquí tu WhatsApp con el 34 delante y sin espacios. Vacío: el botón abre el correo.
   const WHATSAPP = "34650845553";
   if (/^\d{9,15}$/.test(WHATSAPP)) {
-    const a = document.getElementById("cta");
-    a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Hola Diego, he visto tu página. Lo que más tiempo nos quita es ");
-    a.textContent = "Cuéntamelo por WhatsApp";
+    document.querySelectorAll("[data-cta]").forEach(a => {
+      a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Hola Diego, he visto tu página. Lo que más tiempo nos quita es ");
+      a.textContent = "Cuéntamelo por WhatsApp";
+    });
   }
 }
 </script>
