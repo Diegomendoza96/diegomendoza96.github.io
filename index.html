@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diego, menos trabajo manual</title>
+<meta name="claude:search" content="Página personal de una sola columna, en blanco y negro, donde Diego explica que automatiza tareas administrativas para empresas pequeñas y ofrece una primera charla gratis. Carta de presentación, landing sencilla de servicios freelance.">
+<meta name="description" content="Automatizo el trabajo administrativo de empresas pequeñas. Precio cerrado y todo a tu nombre.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#000;color-scheme:light;font:19px/1.6 Helvetica,Arial,sans-serif}
+main{max-width:640px;margin:0 auto;padding:clamp(48px,10vw,104px) 22px 72px}
+h1{font-size:clamp(36px,8vw,52px);line-height:1.06;letter-spacing:-.025em;margin:0 0 28px;text-wrap:balance}
+h2{font-size:27px;line-height:1.2;letter-spacing:-.015em;margin:64px 0 18px}
+p{margin:0 0 20px}
+.lead{font-size:24px;line-height:1.35;margin-bottom:32px}
+ul{margin:0 0 20px;padding-left:22px}
+li{margin-bottom:10px}
+a{color:#000;text-underline-offset:3px}
+.btn{display:inline-block;background:#000;color:#fff;font-weight:700;text-decoration:none;padding:15px 26px;border-radius:6px;margin:8px 0 14px}
+.btn:hover{background:#333}
+a:focus-visible{outline:3px solid #000;outline-offset:3px}
+.contact{font-size:17px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<h1>¿Todavía haces procesos manuales en tu negocio?</h1>
+<p class="lead">Saca mucho más de tu esfuerzo y gana claridad sobre tu negocio.</p>
+<p>Copiar datos de un correo a un Excel. Llamar para recordar citas. Perseguir un presupuesto que nadie contestó.</p>
+<p>Soy Diego y me dedico al <strong>rediseño de procesos</strong>: vemos juntos cómo trabajáis y hasta dónde se puede automatizar.</p>
+<p><strong>Para que tu negocio funcione sin que tengas que estar pendiente de todo.</strong></p>
+
+<h2>Por ejemplo</h2>
+<ul>
+<li><strong>Fotos que se revisan solas.</strong> Análisis con IA de la imagen de un cuadro eléctrico y aviso automático al instalador.</li>
+<li><strong>Facturas pendientes de cobro.</strong> Rediseño de la gestión para que ninguna se quede olvidada.</li>
+<li><strong>Recordatorio de citas.</strong> Para una clínica dental, adaptado al programa que ya tienen instalado. En marcha ahora mismo.</li>
+<li><strong>Cuadro de mandos.</strong> Los números del negocio en una pantalla, para decidir rápido y con datos.</li>
+</ul>
+<p>Lo tuyo será otra cosa. Cuéntamela.</p>
+
+<h2>Cómo funciona</h2>
+<p>Hablamos 30 minutos, gratis. Me cuentas qué os quita más tiempo.</p>
+<p>Si merece la pena automatizarlo, te doy un <strong>precio cerrado</strong>. Si no la merece, <strong>te lo digo</strong> y tan amigos.</p>
+<p>Empezamos por una sola tarea. Pagas por partes, cuando ves que cada una funciona. Y todo queda a tu nombre.</p>
+
+<h2>Por qué yo</h2>
+<p>He dirigido las operaciones de una startup de salud y he trabajado con datos en dos multinacionales. Conozco el problema desde dentro y también sé construir la solución.</p>
+<p>Hablas siempre conmigo.</p>
+
+<h2>Busco tres empresas para empezar 2027</h2>
+<p>Pequeñas, con una tarea que se repite cada semana y ganas de quitársela de encima.</p>
+<a class="btn" id="cta" href="mailto:mendozadeleon53@gmail.com?subject=Una%20tarea%20que%20me%20quita%20tiempo">Cuéntame qué te quita tiempo</a>
+<p class="contact" id="contacto">O escríbeme a <a href="mailto:mendozadeleon53@gmail.com">mendozadeleon53@gmail.com</a></p>
+
+<h2>¿No eres tú, pero conoces a alguien?</h2>
+<p>Seguro que te ha venido una persona a la cabeza. Pásale esta página. Me haces un favor, y puede que a ella también.</p>
+<p>Gracias,<br>Diego</p>
+</main>
+<script>
+{
+  // Pon aquí tu WhatsApp con el 34 delante y sin espacios. Vacío: el botón abre el correo.
+  const WHATSAPP = "34650845553";
+  if (/^\d{9,15}$/.test(WHATSAPP)) {
+    const a = document.getElementById("cta");
+    a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Hola Diego, he visto tu página. Lo que más tiempo nos quita es ");
+    a.textContent = "Cuéntamelo por WhatsApp";
+  }
+}
+</script>
+</body>
+</html>
