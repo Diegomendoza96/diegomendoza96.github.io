@@ -142,7 +142,7 @@
     line-height: 1.35;
     margin: 2rem 0 0;
     padding-left: 1.1rem;
-    border-left: 4px solid var(--accent);
+    border-left: 3px solid var(--line);
   }
 
   .steps { list-style: none; margin: 0; padding: 0; counter-reset: step; }
@@ -185,26 +185,6 @@
   .sign { font-family: var(--head); font-weight: 700; font-size: 1.25rem; margin-top: 2rem; }
 
 
-  .projects li { display: flex; gap: 1rem; align-items: flex-start; }
-  .pico {
-    flex: 0 0 3rem;
-    width: 3rem;
-    height: 3rem;
-    border-radius: 0.7rem;
-    background: var(--panel);
-    display: grid;
-    place-items: center;
-    margin-top: 0.15rem;
-  }
-  .pico svg {
-    width: 1.7rem;
-    height: 1.7rem;
-    fill: none;
-    stroke: var(--ink);
-    stroke-width: 1.6;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
   /* Solo ordenador: título a la izquierda y contenido a la derecha */
   @media (min-width: 900px) {
     main { max-width: 61rem; padding-top: 4rem; }
@@ -249,21 +229,18 @@
     <h2>Algunos proyectos que ya están en marcha</h2>
     <ul class="projects">
       <li>
-        <div class="pico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5z M8 7h3v4H8z M13 7h3v4h-3z M8 14h8 M8 17h8"/></svg></div>
         <div>
           <strong>Cuadros eléctricos revisados por IA</strong>
           <span>Análisis con IA de la imagen de un cuadro eléctrico y aviso automático al instalador.</span>
         </div>
       </li>
       <li>
-        <div class="pico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7 M9 8h3"/></svg></div>
         <div>
           <strong>Facturas pendientes de cobro</strong>
           <span>Seguimiento automatizado de los clientes con facturas pendientes de cobro.</span>
         </div>
       </li>
       <li>
-        <div class="pico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4z M4 10h16 M8 3v5 M16 3v5 M9 15l2 2 4-4"/></svg></div>
         <div>
           <strong>Recordatorio de citas</strong>
           <span>Automatización de los recordatorios de citas a través de WhatsApp en una clínica.</span>
