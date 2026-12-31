@@ -100,12 +100,13 @@
   .btn:hover { background: var(--accent-hover); }
   .btn:focus-visible, a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
-  .who { display: flex; gap: 1.25rem; align-items: flex-start; }
+  .who { display: flow-root; }
   .photo {
-    flex: 0 0 6.5rem;
-    width: 6.5rem;
-    height: 6.5rem;
-    border-radius: 50%;
+    float: right;
+    width: min(8.5rem, 33vw);
+    height: min(8.5rem, 33vw);
+    margin: 0.4rem 0 0.75rem 1.25rem;
+    border-radius: 1.1rem;
     background: var(--panel);
     border: 1px solid var(--line);
     display: grid;
